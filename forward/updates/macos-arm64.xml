@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Mirdain Forward - macos-arm64</title>
+    <description>Mirdain Forward releases for macos-arm64.</description>
+    <item>
+      <title>Mirdain Forward 1.5.3</title>
+      <pubDate>Thu, 03 Dec 2026 08:21:33 GMT</pubDate>
+      <link>https://github.com/ryanmirdain/mirdain_forward/releases/tag/v1.5.3</link>
+      <description>&lt;p&gt;Sending a plate to a Bambu printer no longer fails when a sliced filament has no matching spool. Filaments that match a loaded spool by material, color, and extruder still use it, and any filament without a match prints from the AMS slot at its position in the slice, so filament 2 uses slot 2.&lt;/p&gt;</description>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/ryanmirdain/mirdain_forward/releases/download/v1.5.3/mirdain_forward-macos-arm64.dmg" length="28333569" type="application/octet-stream" sparkle:os="macos" sparkle:version="1.5.3" sparkle:shortVersionString="1.5.3" sparkle:edSignature="fNQjTkUswZOqzml9vHtdLAslh76EVpbxU9HNJPMbXe8ORRSYh4GKp41H45mQngh6ZKcDwtqW8tYkBfVYqPTdAg==" />
+    </item>
+    <item>
+      <title>Mirdain Forward 1.5.2</title>
+      <pubDate>Thu, 03 Dec 2026 04:51:38 GMT</pubDate>
+      <link>https://github.com/ryanmirdain/mirdain_forward/releases/tag/v1.5.2</link>
+      <description>&lt;p&gt;Forward now picks the right spools on Bambu printers automatically. When you send a plate, it matches each sliced filament to a loaded AMS or external spool by material, color, and extruder, and stops before uploading if one is missing, so make sure each spool's material is set on the printer. The web slicer's Add Printer page can now fill in a Bambu printer's serial number from its address, and a new &lt;strong&gt;Refresh Printers&lt;/strong&gt; menu item picks up printers added in the slicer since Forward started. Serial lookup also waits longer for an idle P1P to wake.&lt;/p&gt;&lt;p&gt;Closing a plate's progress notification now keeps it closed for that transfer. On Windows, Forward points out where its tray icon lives after setup, and the installer stops any running copy of Forward first and keeps an existing start-at-login entry pointed at the new install.&lt;/p&gt;</description>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/ryanmirdain/mirdain_forward/releases/download/v1.5.2/mirdain_forward-macos-arm64.dmg" length="28333705" type="application/octet-stream" sparkle:os="macos" sparkle:version="1.5.2" sparkle:shortVersionString="1.5.2" sparkle:edSignature="Zo/6FJwnwjm0zyZgLjJEQIbrnZFp11C0Ier63qMXE1ttiwug8HbUdRcsPjpD3thvStXX8jSVbgZKEGxsdRQWCA==" />
+    </item>
+    <item>
+      <title>Mirdain Forward 1.5.1</title>
+      <pubDate>Sat, 28 Nov 2026 06:07:01 GMT</pubDate>
+      <link>https://github.com/ryanmirdain/mirdain_forward/releases/tag/v1.5.1</link>
+      <description>&lt;p&gt;When you add a Bambu Lab printer on your local network, Forward now fills in its serial number by asking the printer as soon as you enter its address.&lt;/p&gt;&lt;p&gt;Forward can now send any plate of a multi-plate slice to your printer.&lt;/p&gt;&lt;p&gt;Forward for macOS is now signed by Mirdain Systems and notarized by Apple, so macOS opens it after you download it instead of blocking it as coming from an unidentified developer.&lt;/p&gt;</description>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/ryanmirdain/mirdain_forward/releases/download/v1.5.1/mirdain_forward-macos-arm64.dmg" length="28316196" type="application/octet-stream" sparkle:os="macos" sparkle:version="1.5.1" sparkle:shortVersionString="1.5.1" sparkle:edSignature="DfHHWEKJk+aRdf9IhZkZiwhVAuVqgrXMWvwXA1XITO0FODK75sbyZ3F+X2yjHI1e0bmShWMieFqaBjgTHGy5Dg==" />
+    </item>
+    <item>
+      <title>Mirdain Forward 1.5.0</title>
+      <pubDate>Thu, 26 Nov 2026 23:33:00 GMT</pubDate>
+      <link>https://github.com/ryanmirdain/mirdain_forward/releases/tag/v1.5.0</link>
+      <description>&lt;p&gt;Forward now connects to many more printers. Alongside Bambu, it supports Klipper (Moonraker), OctoPrint, Creality, Flashforge (including older models), Duet, Snapmaker 2.0, UltiMaker S-line, Dremel, ESP3D and MKS Wi-Fi boards, legacy QIDI printers, Repetier-Server, and SimplyPrint cloud printers. Printers whose slicer presets come from other brands are matched to the right connection type automatically.&lt;/p&gt;&lt;p&gt;A new preference, &lt;strong&gt;Quit when the window closes&lt;/strong&gt;, makes closing Forward's window quit the app. It is off by default, so Forward keeps running in the menu bar or tray and the web slicer can still send to printers. If a plate is transferring when you close the window, Forward finishes sending it first.&lt;/p&gt;&lt;p&gt;On macOS, the File menu has a &lt;strong&gt;Close&lt;/strong&gt; item, and Forward's window no longer reopens blank after macOS reclaims its memory in the background.&lt;/p&gt;</description>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/ryanmirdain/mirdain_forward/releases/download/v1.5.0/mirdain_forward-macos-arm64.dmg" length="28227757" type="application/octet-stream" sparkle:os="macos" sparkle:version="1.5.0" sparkle:shortVersionString="1.5.0" sparkle:edSignature="mhz/zuEfXIahRufuzpuIQ+WYj8JVII3YWEkT4F9clwGcbYo1EbKYq1dpdaSZACopITa92y+B3N9ADi2ELuZuBQ==" />
+    </item>
+    <item>
+      <title>Mirdain Forward 1.4.0</title>
+      <pubDate>Thu, 26 Nov 2026 01:34:53 GMT</pubDate>
+      <link>https://github.com/ryanmirdain/mirdain_forward/releases/tag/v1.4.0</link>
+      <description>&lt;p&gt;Send models to Gwaith straight from your desktop and it slices them in the background. On macOS, drag an STL or 3MF onto a printer in the panel that appears under Forward's menu bar icon, and add optional notes for Gwaith. On Windows, right-click a model in Explorer and choose &lt;strong&gt;Send to Gwaith&lt;/strong&gt;, then the printer. When Gwaith finishes, Forward sends the plate to that printer. Click a run to open its session and chat in the slicer.&lt;/p&gt;&lt;p&gt;Forward's notifications now show progress as plates download, send and slice, and update in place. On Windows they appear in Forward's own card by the tray icon instead of system notifications.&lt;/p&gt;&lt;p&gt;Bambu printers are more reliable to reach: Forward retries when a sleeping printer's Wi-Fi is slow to wake, and connection errors name the address it tried. On Windows, setup and the installer have a refreshed look, closing Forward's window no longer leaves it blank when reopened, and the window uses less memory while hidden.&lt;/p&gt;</description>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/ryanmirdain/mirdain_forward/releases/download/v1.4.0/mirdain_forward-macos-arm64.dmg" length="28069866" type="application/octet-stream" sparkle:os="macos" sparkle:version="1.4.0" sparkle:shortVersionString="1.4.0" sparkle:edSignature="RcFfXIdklmk/Wwu0/rOQDfInNwBCJY41oUnA/HOPkLLGOz4dZvIKNkObX4wQBXvNQ0RMnn6wFvWeAFxCerQKCA==" />
+    </item>
+    <item>
+      <title>Mirdain Forward 1.3.0</title>
+      <pubDate>Wed, 25 Nov 2026 02:38:16 GMT</pubDate>
+      <link>https://github.com/ryanmirdain/mirdain_forward/releases/tag/v1.3.0</link>
+      <description>&lt;p&gt;Forward now opens its own window when it starts. The first time, it walks you through setup: choose whether Forward launches at sign-in and sends notifications, sign in to Mirdain in your browser, and pick your organization. Forward then lists that organization's printers in the menu bar and offers to add one, with the same printer setup as mirdainsystems.com/forward.&lt;/p&gt;&lt;p&gt;Afterwards, Forward opens straight to the slicer, kept on your organization. Use &lt;strong&gt;Add Printer…&lt;/strong&gt; and &lt;strong&gt;Organization&lt;/strong&gt; in the menu to add printers or switch organizations, and &lt;strong&gt;Preferences…&lt;/strong&gt; to change your startup, notification, and update choices.&lt;/p&gt;</description>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/ryanmirdain/mirdain_forward/releases/download/v1.3.0/mirdain_forward-macos-arm64.dmg" length="28027728" type="application/octet-stream" sparkle:os="macos" sparkle:version="1.3.0" sparkle:shortVersionString="1.3.0" sparkle:edSignature="SoxCXhotrO69mfTNwmu4mJhGcehKVi4+AWkpG/BiSbKO7UfX8wveBMzAb6fik140tXQM+AuWJXOFIAa8DsMBBg==" />
+    </item>
+    <item>
+      <title>Mirdain Forward 1.2.0</title>
+      <pubDate>Tue, 24 Nov 2026 04:01:17 GMT</pubDate>
+      <link>https://github.com/ryanmirdain/mirdain_forward/releases/tag/v1.2.0</link>
+      <description>&lt;p&gt;Choose &lt;strong&gt;Open Slicer&lt;/strong&gt; from the Forward menu to use the Mirdain web slicer in its own window. Sending plates to your printers and saving to USB work straight from the window, and signing in opens in your default browser so your password manager can fill it in. Opening Forward again while it's running brings the slicer window back.&lt;/p&gt;</description>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/ryanmirdain/mirdain_forward/releases/download/v1.2.0/mirdain_forward-macos-arm64.dmg" length="27832278" type="application/octet-stream" sparkle:os="macos" sparkle:version="1.2.0" sparkle:shortVersionString="1.2.0" sparkle:edSignature="jNIrUmR3tDmU2JiAnukY5DTODzCbotBNcNCfCndGD8ISyVQ1Bpe2vLRvpt1peWDQi5FFrEV7fIozKSk9XssmDA==" />
+    </item>
+    <item>
+      <title>Mirdain Forward 1.1.3</title>
+      <pubDate>Sat, 21 Nov 2026 02:00:44 GMT</pubDate>
+      <link>https://github.com/ryanmirdain/mirdain_forward/releases/tag/v1.1.3</link>
+      <description>&lt;p&gt;Choose &lt;strong&gt;Send to USB&lt;/strong&gt; in the Mirdain web slicer to save the selected plate straight to a USB drive or SD card through Forward. Forward ejects the drive when the file is saved, so you can move it to your printer right away.&lt;/p&gt;</description>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/ryanmirdain/mirdain_forward/releases/download/v1.1.3/mirdain_forward-macos-arm64.dmg" length="27819511" type="application/octet-stream" sparkle:os="macos" sparkle:version="1.1.3" sparkle:shortVersionString="1.1.3" sparkle:edSignature="aijRoOvmWXX1NM2RSowTt76fgb+3K6o9QRu23863MXmTGHpfKMVLI35bvnuMXFoYU1ekmwBow7uWDBxBs8ZcDA==" />
+    </item>
+    <item>
+      <title>Mirdain Forward 1.1.2</title>
+      <pubDate>Wed, 18 Nov 2026 08:15:42 GMT</pubDate>
+      <link>https://github.com/ryanmirdain/mirdain_forward/releases/tag/v1.1.2</link>
+      <description>&lt;p&gt;New installs open printer setup in your browser from the first-launch dialog. Choose &lt;strong&gt;Set Up Printer…&lt;/strong&gt; from the menu bar or system tray to add another printer at any time.&lt;/p&gt;&lt;p&gt;The macOS installer opens to a branded &lt;strong&gt;Mirdain Forward Setup&lt;/strong&gt; window: drag Mirdain Forward into Applications.&lt;/p&gt;</description>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/ryanmirdain/mirdain_forward/releases/download/v1.1.2/mirdain_forward-macos-arm64.dmg" length="27809804" type="application/octet-stream" sparkle:os="macos" sparkle:version="1.1.2" sparkle:shortVersionString="1.1.2" sparkle:edSignature="l7Wb4BYiWVrqWoM5PL1Ng5X8PJrKvupCe80h/Z/WKswpboN7W0qA69WhN4HRniHtapB9dmZCEjITgeIb0ioOAg==" />
+    </item>
+    <item>
+      <title>Mirdain Forward 1.1.1</title>
+      <pubDate>Wed, 11 Nov 2026 23:17:10 GMT</pubDate>
+      <link>https://github.com/ryanmirdain/mirdain_forward/releases/tag/v1.1.1</link>
+      <description>&lt;p&gt;Forward now supports the guided setup on the Mirdain website. The website can verify that Forward is running before you finish adding a printer.&lt;/p&gt;&lt;p&gt;Adds a read-only health endpoint and allows connections from the Mirdain website and local development pages. Verification does not contact your printer or start a print.&lt;/p&gt;</description>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/ryanmirdain/mirdain_forward/releases/download/v1.1.1/mirdain_forward-macos-arm64.dmg" length="27474941" type="application/octet-stream" sparkle:os="macos" sparkle:version="1.1.1" sparkle:shortVersionString="1.1.1" sparkle:edSignature="efAw6CizCvfrAFv2cBUYGaa/Aj77D86q36FNCb3wsfw8JuiNFWzpgQHo/cDJMn4r57VU9L25CQKgp0GUmd4gDQ==" />
+    </item>
+    <item>
+      <title>Mirdain Forward 1.1.0</title>
+      <pubDate>Wed, 11 Nov 2026 19:27:37 GMT</pubDate>
+      <link>https://github.com/ryanmirdain/mirdain_forward/releases/tag/v1.1.0</link>
+      <description>&lt;p&gt;Check for new Forward versions from the tray menu, or enable background update checks in Preferences.&lt;/p&gt;&lt;p&gt;Updates verify signed packages before installation. macOS postpones an update-requested relaunch until the current plate transfer finishes; Windows asks you to finish sending before installing.&lt;/p&gt;&lt;p&gt;Windows now includes a per-user setup installer with update support. This release also fixes packaging of the WinSparkle license files.&lt;/p&gt;</description>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/ryanmirdain/mirdain_forward/releases/download/v1.1.0/mirdain_forward-macos-arm64.dmg" length="27473442" type="application/octet-stream" sparkle:os="macos" sparkle:version="1.1.0" sparkle:shortVersionString="1.1.0" sparkle:edSignature="OoLSnIlYQ2XjPLDUsH8j+Lqijwv/bbt1oOcC7Ku6qaAIGXHvde4oPnSY+vI+TG1pzfGZAc4JYDexFlfirqLCCQ==" />
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+  <!-- Copied from mirdain_web_slicer/vendor/mirdain-chat-ui/src/GwaithIcon.tsx. -->
+  <defs>
+    <clipPath id="gwaith-leaf">
+      <path d="M7 25C3 12 13 3 27 5c2 14-7 24-20 20Z" />
+    </clipPath>
+    <mask id="gwaith-center" maskUnits="userSpaceOnUse" x="0" y="0" width="32" height="32">
+      <path fill="white" d="M0 0h32v32H0z" />
+      <path d="M4 28 27 5" stroke="black" stroke-width="4.5" />
+    </mask>
+  </defs>
+  <g stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <g clip-path="url(#gwaith-leaf)" mask="url(#gwaith-center)">
+      <path d="M0 5Q16 13 32 15M0 12Q16 20 32 22" />
+    </g>
+    <path d="M7 25C3 12 13 3 27 5c2 14-7 24-20 20Z" />
+    <path d="M4 28 27 5" />
+  </g>
+</svg>
